@@ -2,9 +2,7 @@
 To down load the eclipse: https://www.eclipse.org/downloads/  (The first one: Eclipse IDE for Java Developers)
 2. Install tomcat, and eclipse J2EE plug-in for web project.
 Tomcat: http://tomcat.apache.org/download-70.cgi  Download tomcat7.0 core
-
-Eclipse J2EE plugin:
-Help=>Install New Software=> Add the following address:Luna - http://download.eclipse.org/webtools/repository/luna =>choose WTP 3.6.2 and WTP SDK 3.6.2
+Eclipse J2EE plugin: Help=>Install New Software=> Add the following address:Luna - http://download.eclipse.org/webtools/repository/luna =>choose WTP 3.6.2 and WTP SDK 3.6.2
 
 3. LogpieShopping use gradle as our build system to manage all the dependencies on SprintMVC.
 We create a gradle wrapper in our project, so you don't really need to install Gradle for your self.
