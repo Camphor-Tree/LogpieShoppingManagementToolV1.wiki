@@ -1,17 +1,21 @@
 * **Setup EC2 instance **
+
 Security config:
 HTTP
 TCP
 80
 0.0.0.0/0
+
 Custom TCP Rule
 TCP
 8080
 0.0.0.0/0
+
 SSH
 TCP
 22
 0.0.0.0/0
+
 All ICMP
 All
 N/A
