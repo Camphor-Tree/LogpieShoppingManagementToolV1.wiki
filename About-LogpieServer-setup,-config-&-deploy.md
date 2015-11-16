@@ -21,6 +21,10 @@ All
 N/A
 0.0.0.0/0
 
+* **change the permission for pem file**
+
+chmod 400 xxx.pem
+
 * **Install mysql on EC2 instance:**
 1. http://samstarling.co.uk/2010/10/installing-mysql-on-an-ec2-micro-instance/
 
