@@ -23,6 +23,15 @@ N/A
 
 * **Install mysql on EC2 instance:**
 1. http://samstarling.co.uk/2010/10/installing-mysql-on-an-ec2-micro-instance/
+`sudo yum install mysql
+sudo yum install mysql-server
+sudo yum install mysql-devel
+sudo chgrp -R mysql /var/lib/mysql
+sudo chmod -R 770 /var/lib/mysql
+sudo service mysqld start
+By this stage, you’ll have MySQL installed and the service started. The next step is to set a password for the root user:
+
+/usr/bin/mysqladmin -u root password yourpasswordhere`
 
 * **Using iptable to forward 80 to 8080**
 1. http://stackoverflow.com/questions/12464926/linux-in-ec2amazon-cannot-use-port-80-for-tomcat
