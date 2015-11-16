@@ -1,3 +1,22 @@
+* **Setup EC2 instance **
+Security config:
+HTTP
+TCP
+80
+0.0.0.0/0
+Custom TCP Rule
+TCP
+8080
+0.0.0.0/0
+SSH
+TCP
+22
+0.0.0.0/0
+All ICMP
+All
+N/A
+0.0.0.0/0
+
 * **Install mysql on EC2 instance:**
 1. http://samstarling.co.uk/2010/10/installing-mysql-on-an-ec2-micro-instance/
 
