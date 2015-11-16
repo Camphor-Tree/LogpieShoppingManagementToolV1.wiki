@@ -1,4 +1,4 @@
-* **Setup EC2 instance **
+* **Setup EC2 instance**
 
 Security config:
 HTTP
