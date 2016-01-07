@@ -47,6 +47,9 @@ By this stage, you’ll have MySQL installed and the service started. The next s
 * **Using iptable to forward 80 to 8080**
 1. http://stackoverflow.com/questions/12464926/linux-in-ec2amazon-cannot-use-port-80-for-tomcat
 
+* **Tomcat configuration file path**
+/usr/share/tomcat7/conf
+
 * **Connect to ec2 instance:**
 1. cd LogpieShopping root folder
 1. sudo ssh 54.213.159.70 -i LogpieShopping.pem -l ec2-user
