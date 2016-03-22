@@ -12,3 +12,7 @@ Lopgie将建立微信公众号来方便自动化帮助用户查询信息
 1. 订单查询的page如何认证用户？  链接应包括一个安全认证码（有效期1天）， 解密安全认证码可以得到logpie系统的用户档案id， 从而查询订单。
 1. 新增一个用户档案更新page
 1. 应使用WeUI http://weui.github.io/weui/
+
+微信提供的WeUI公共源: //res.wx.qq.com/open/libs/weui/0.4.0/weui.min.css
+
+https://github.com/weui/weui/wiki/getting-started
