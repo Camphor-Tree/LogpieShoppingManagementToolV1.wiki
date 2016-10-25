@@ -9,7 +9,6 @@ We create a gradle wrapper in our project, so you don't really need to install G
 You can run 
 `./gradlew build` to build the project
 `./gradlew eclipse` to build the necessary eclipse project dependencies so that the project won't contain error in eclipse.
-
 After `./gradlew build` it will build the .war file (in directory build/libs/LogpieShopping-<version>.war) to be ready to deploy on remote or local tomcat instance.
 
 4. From v2.0, Logpie started to use Hibernate as our relationship database access tool.
