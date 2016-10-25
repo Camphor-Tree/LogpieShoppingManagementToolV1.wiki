@@ -11,3 +11,8 @@ You can run
 `./gradlew eclipse` to build the necessary eclipse project dependencies so that the project won't contain error in eclipse.
 
 After `./gradlew build` it will build the .war file (in directory build/libs/LogpieShopping-<version>.war) to be ready to deploy on remote or local tomcat instance.
+
+4. From v2.0, Logpie started to use Hibernate as our relationship database access tool.
+First thing, we need to install eclipse hibernate tool (now integrated in JBoss)
+Open eclipse, Help => Eclipse Marketplace => search "Hibernate" => Install JBoss
+http://www.jitendrazaa.com/blog/java/hibernate/step-by-step-hibernate-tutorial-using-eclipse-wtp/
