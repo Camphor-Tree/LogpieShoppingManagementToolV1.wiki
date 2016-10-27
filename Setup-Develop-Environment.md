@@ -15,3 +15,7 @@ After `./gradlew build` it will build the .war file (in directory build/libs/Log
 First thing, we need to install eclipse hibernate tool (now integrated in JBoss)
 Open eclipse, Help => Eclipse Marketplace => search "Hibernate" => Install JBoss
 http://www.jitendrazaa.com/blog/java/hibernate/step-by-step-hibernate-tutorial-using-eclipse-wtp/
+
+5. Note: when you setup hibernate sql connection. MAMP's mysql default port is 8889 instead of 3309
+5. Generating DAO classes using Hibernate:
+https://my.oschina.net/u/1273696/blog/378631
