@@ -59,6 +59,12 @@ sudo yum install tomcat7
 * **Tomcat configuration file path**
 /usr/share/tomcat7/conf
 
+* **Download file from server**
+scp -i LogpieEC2_2016.pem ec2-user@<OLD EC2 instance IP>:/usr/share/tomcat7/conf/server.xml ./server.xml
+
+* **Send file to server**
+sudo scp -i LogpieEC2_2017.pem <file Path> ec2-user@<New EC2 instance IP>:/home/ec2-user/
+
 
 * **Connect to ec2 instance:**
 1. cd LogpieShopping root folder
