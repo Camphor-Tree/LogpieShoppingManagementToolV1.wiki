@@ -47,6 +47,10 @@ By this stage, you’ll have MySQL installed and the service started. The next s
 * **Using iptable to forward 80 to 8080**
 1. http://stackoverflow.com/questions/12464926/linux-in-ec2amazon-cannot-use-port-80-for-tomcat
 
+sudo /sbin/iptables -A INPUT -i eth0 -p tcp --dport 80 -j ACCEPT
+sudo /sbin/iptables -A INPUT -i eth0 -p tcp --dport 8080 -j ACCEPT
+sudo /sbin/iptables -A PREROUTING -t nat -i eth0 -p tcp --dport 80 -j REDIRECT --to-port 8080
+
 * **Tomcat configuration file path**
 /usr/share/tomcat7/conf
 
