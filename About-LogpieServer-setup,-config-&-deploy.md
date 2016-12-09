@@ -53,8 +53,12 @@ sudo /sbin/iptables -A INPUT -i eth0 -p tcp --dport 8080 -j ACCEPT
 
 sudo /sbin/iptables -A PREROUTING -t nat -i eth0 -p tcp --dport 80 -j REDIRECT --to-port 8080
 
+* **Install Tomcat**
+sudo yum install tomcat7
+
 * **Tomcat configuration file path**
 /usr/share/tomcat7/conf
+
 
 * **Connect to ec2 instance:**
 1. cd LogpieShopping root folder
